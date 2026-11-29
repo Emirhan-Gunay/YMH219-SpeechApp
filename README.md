@@ -13,7 +13,7 @@ Pencerenin üstündeki renkli şerit o an **hangi işlemin aktif olduğunu** gö
   - `SpeechRecognitionEngine`, `DictationGrammar`, `Choices` / `GrammarBuilder` (komut grameri)
 
 ## Kurulum ve Çalıştırma
-1. `git clone https://github.com/<kullanici-adi>/YMH219-SpeechApp.git`
+1. `git clone https://github.com/Emirhan-Gunay/YMH219-SpeechApp.git`
 2. `YMH219-SpeechApp.sln` dosyasını Visual Studio ile açın ve **F5** ile çalıştırın.  
    Komut satırından: `dotnet run --project SesAsistani`
 
